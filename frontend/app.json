@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "Lhasa Interiors",
+    "slug": "lhasa-interiors",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon-1024.png",
+    "scheme": "lhasa-interiors",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/images/lhasa-logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#6B5B95"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.lhasainteriors.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#6B5B95"
+      },
+      "package": "com.lhasainteriors.app",
+      "edgeToEdgeEnabled": true,
+      "usesCleartextTraffic": true
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/lhasa-logo.png"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": false
+    },
+    "extra": {
+      "EXPO_PUBLIC_BACKEND_URL": "http://10.255.195.120:8000"
+    }
+  }
+}
